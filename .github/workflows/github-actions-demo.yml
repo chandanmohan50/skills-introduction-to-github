@@ -7,7 +7,7 @@ jobs:
     steps:
       # This step checks out a copy of your repository.
       - name: My first step - check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       # This step references the directory that contains the action.
       - name: Use local hello-world-action
         uses: ./.github/workflows
